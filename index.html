@@ -1,0 +1,395 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NexaHire connects talented professionals with exciting career opportunities. Explore jobs and find your next career move.">
+    <title>NexaHire | Recruitment & Career Solutions</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar container" aria-label="Main navigation">
+            <a href="#home" class="logo">
+                Nexa<span>Hire</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="navLinks">
+                ☰
+            </button>
+
+            <div class="nav-links" id="navLinks">
+                <a href="#home">Home</a>
+                <a href="#careers">Find Jobs</a>
+                <a href="#contact">Contact</a>
+                <a href="#careers" class="nav-button">Explore Careers</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- SECTION 1: HOME -->
+        <section class="hero" id="home">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <span class="eyebrow">YOUR CAREER. OUR PRIORITY.</span>
+
+                    <h1>
+                        Connecting Talent.<br>
+                        <span>Creating Futures.</span>
+                    </h1>
+
+                    <p>
+                        Discover exciting career opportunities and connect
+                        with employers who value your talent. Your next
+                        professional journey starts here.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#careers" class="btn btn-primary">
+                            Explore Jobs →
+                        </a>
+                        <a href="#contact" class="btn btn-outline">
+                            Contact Us
+                        </a>
+                    </div>
+
+                    <div class="hero-stats">
+                        <div>
+                            <h3>500+</h3>
+                            <p>Career Opportunities</p>
+                        </div>
+                        <div>
+                            <h3>120+</h3>
+                            <p>Partner Companies</p>
+                        </div>
+                        <div>
+                            <h3>95%</h3>
+                            <p>Client Satisfaction</p>
+                        </div>
+                    </div>
+                    <p class="demo-note">Illustrative figures for this fictional agency.</p>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="visual-card">
+                        <div class="visual-icon">✦</div>
+                        <h2>Find Your Next Opportunity</h2>
+                        <p>Discover a career that matches your skills and ambitions.</p>
+                        <div class="visual-tag">Your Future Starts Here</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: CAREERS -->
+        <section class="careers section-padding" id="careers">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">OPPORTUNITIES AWAIT</span>
+                    <h2>Explore Open Positions</h2>
+                    <p>Find a role that matches your interests, experience and career goals.</p>
+                </div>
+
+                <!-- Vacancy Filters -->
+                <div class="filter-panel">
+                    <div class="filter-field">
+                        <label for="searchInput">Search Job</label>
+                        <input type="search" id="searchInput"
+                            placeholder="e.g. Web Developer">
+                    </div>
+
+                    <div class="filter-field">
+                        <label for="locationFilter">Location</label>
+                        <select id="locationFilter">
+                            <option value="">All Locations</option>
+                            <option value="Mumbai">Mumbai</option>
+                            <option value="Pune">Pune</option>
+                            <option value="Bengaluru">Bengaluru</option>
+                            <option value="Remote">Remote</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-field">
+                        <label for="categoryFilter">Department</label>
+                        <select id="categoryFilter">
+                            <option value="">All Departments</option>
+                            <option value="IT">Information Technology</option>
+                            <option value="Marketing">Marketing</option>
+                            <option value="HR">Human Resources</option>
+                            <option value="Finance">Finance</option>
+                            <option value="Operations">Operations</option>
+                        </select>
+                    </div>
+
+                    <button type="button" id="resetFilters" class="btn btn-reset">
+                        Reset Filters
+                    </button>
+                </div>
+
+                <p class="results-count" id="resultsCount" aria-live="polite">
+                    Showing all available positions
+                </p>
+
+                <!-- Job Listings -->
+                <div class="job-grid" id="jobGrid">
+
+                    <article class="job-card"
+                        data-title="Frontend Developer"
+                        data-location="Mumbai"
+                        data-category="IT">
+                        <span class="job-icon">💻</span>
+                        <span class="job-type">Full Time</span>
+                        <h3>Frontend Developer</h3>
+                        <p class="company">Nexa Digital Solutions</p>
+                        <div class="job-details">
+                            <span>📍 Mumbai</span>
+                            <span>₹4–6 LPA</span>
+                        </div>
+                        <p class="job-description">
+                            Build responsive user interfaces using HTML, CSS and JavaScript.
+                        </p>
+                        <button class="apply-btn" type="button"
+                            data-job="Frontend Developer">Apply Now →</button>
+                    </article>
+
+                    <article class="job-card"
+                        data-title="Digital Marketing Executive"
+                        data-location="Pune"
+                        data-category="Marketing">
+                        <span class="job-icon">📈</span>
+                        <span class="job-type">Full Time</span>
+                        <h3>Digital Marketing Executive</h3>
+                        <p class="company">BrightPath Media</p>
+                        <div class="job-details">
+                            <span>📍 Pune</span>
+                            <span>₹3–5 LPA</span>
+                        </div>
+                        <p class="job-description">
+                            Manage digital campaigns, social media and marketing strategies.
+                        </p>
+                        <button class="apply-btn" type="button"
+                            data-job="Digital Marketing Executive">Apply Now →</button>
+                    </article>
+
+                    <article class="job-card"
+                        data-title="HR Recruitment Associate"
+                        data-location="Mumbai"
+                        data-category="HR">
+                        <span class="job-icon">👥</span>
+                        <span class="job-type">Full Time</span>
+                        <h3>HR Recruitment Associate</h3>
+                        <p class="company">PeopleFirst Consulting</p>
+                        <div class="job-details">
+                            <span>📍 Mumbai</span>
+                            <span>₹3–4 LPA</span>
+                        </div>
+                        <p class="job-description">
+                            Support hiring processes, candidate screening and interviews.
+                        </p>
+                        <button class="apply-btn" type="button"
+                            data-job="HR Recruitment Associate">Apply Now →</button>
+                    </article>
+
+                    <article class="job-card"
+                        data-title="Financial Analyst"
+                        data-location="Bengaluru"
+                        data-category="Finance">
+                        <span class="job-icon">📊</span>
+                        <span class="job-type">Full Time</span>
+                        <h3>Financial Analyst</h3>
+                        <p class="company">Apex Finance Group</p>
+                        <div class="job-details">
+                            <span>📍 Bengaluru</span>
+                            <span>₹5–7 LPA</span>
+                        </div>
+                        <p class="job-description">
+                            Analyse financial data and prepare business performance reports.
+                        </p>
+                        <button class="apply-btn" type="button"
+                            data-job="Financial Analyst">Apply Now →</button>
+                    </article>
+
+                    <article class="job-card"
+                        data-title="Operations Executive"
+                        data-location="Remote"
+                        data-category="Operations">
+                        <span class="job-icon">⚙️</span>
+                        <span class="job-type">Remote</span>
+                        <h3>Operations Executive</h3>
+                        <p class="company">CoreBridge Services</p>
+                        <div class="job-details">
+                            <span>📍 Remote</span>
+                            <span>₹3–5 LPA</span>
+                        </div>
+                        <p class="job-description">
+                            Coordinate business operations, reporting and daily activities.
+                        </p>
+                        <button class="apply-btn" type="button"
+                            data-job="Operations Executive">Apply Now →</button>
+                    </article>
+
+                    <article class="job-card"
+                        data-title="React Developer"
+                        data-location="Remote"
+                        data-category="IT">
+                        <span class="job-icon">🚀</span>
+                        <span class="job-type">Full Time</span>
+                        <h3>React Developer</h3>
+                        <p class="company">TechNova Innovations</p>
+                        <div class="job-details">
+                            <span>📍 Remote</span>
+                            <span>₹5–8 LPA</span>
+                        </div>
+                        <p class="job-description">
+                            Develop interactive web applications using React and JavaScript.
+                        </p>
+                        <button class="apply-btn" type="button"
+                            data-job="React Developer">Apply Now →</button>
+                    </article>
+
+                </div>
+
+                <p id="noResults" class="no-results" hidden>
+                    No matching jobs found. Try changing your filters.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- SECTION 3: CONTACT -->
+        <section class="contact section-padding" id="contact">
+            <div class="container contact-layout">
+
+                <div class="contact-info">
+                    <span class="eyebrow">LET'S CONNECT</span>
+                    <h2>Take the Next Step in Your Career.</h2>
+                    <p>
+                        Have a question or looking for the right opportunity?
+                        Send us an enquiry and our fictional recruitment team
+                        will be happy to assist.
+                    </p>
+
+                    <div class="contact-detail">
+                        <span>✉</span>
+                        <div>
+                            <strong>Email</strong>
+                            <p>hello@nexahire.example</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail">
+                        <span>☎</span>
+                        <div>
+                            <strong>Phone</strong>
+                            <p>+91 90000 12345</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail">
+                        <span>⌖</span>
+                        <div>
+                            <strong>Location</strong>
+                            <p>Mumbai, Maharashtra, India</p>
+                        </div>
+                    </div>
+                    <p class="demo-note">All contact details are fictional demonstration data.</p>
+                </div>
+
+                <div class="form-card">
+                    <h3>Send an Enquiry</h3>
+                    <p>Fill in the details below to get started.</p>
+
+                    <form id="enquiryForm" novalidate>
+
+                        <div class="form-group">
+                            <label for="fullName">Full Name *</label>
+                            <input type="text" id="fullName"
+                                placeholder="Enter your full name"
+                                autocomplete="name"
+                                required>
+                            <small class="error" id="nameError"></small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email"
+                                placeholder="example@email.com"
+                                autocomplete="email"
+                                required>
+                            <small class="error" id="emailError"></small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone"
+                                placeholder="10-digit mobile number"
+                                autocomplete="tel"
+                                required>
+                            <small class="error" id="phoneError"></small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="interest">Area of Interest *</label>
+                            <select id="interest" required>
+                                <option value="">Select an option</option>
+                                <option value="IT">Information Technology</option>
+                                <option value="Marketing">Marketing</option>
+                                <option value="HR">Human Resources</option>
+                                <option value="Finance">Finance</option>
+                                <option value="Operations">Operations</option>
+                                <option value="Other">Other</option>
+                            </select>
+                            <small class="error" id="interestError"></small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Your Message *</label>
+                            <textarea id="message" rows="4"
+                                placeholder="Tell us about your enquiry..."
+                                required></textarea>
+                            <small class="error" id="messageError"></small>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary submit-btn">
+                            Submit Enquiry →
+                        </button>
+
+                        <p id="formFeedback" class="form-feedback"
+                            role="status" aria-live="polite"></p>
+
+                        <p class="privacy-note">
+                            Demonstration only. No personal information is sent or stored.
+                        </p>
+
+                    </form>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <a href="#home" class="logo footer-logo">
+                Nexa<span>Hire</span>
+            </a>
+            <p>Connecting Talent. Creating Futures.</p>
+            <p>© 2026 NexaHire. Fictional recruitment agency demonstration.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
